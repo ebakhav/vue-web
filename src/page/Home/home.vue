@@ -19,6 +19,9 @@ import { Button } from '@/components/ui/button'
     </p>
 
     <div class="scale-z-10">
+    <Button variant="domus" class="mr-2">
+        <RouterLink to="/canvas">canvas</RouterLink>
+      </Button>
 
       <Button variant="domus" class="mr-2">
         <RouterLink to="/indecision">yes or no</RouterLink>
